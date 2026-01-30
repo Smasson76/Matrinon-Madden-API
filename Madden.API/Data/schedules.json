@@ -1,0 +1,198 @@
+{
+    "reg": [
+        {
+            "544735517": {
+                "awayScore": 37,
+                "awayTeamId": 775553053,
+                "homeScore": 38,
+                "homeTeamId": 775553056,
+                "isGameOfTheWeek": false,
+                "scheduleId": 544735517,
+                "seasonIndex": 0,
+                "stageIndex": 1,
+                "status": 3,
+                "weekIndex": 15
+            },
+            "544735518": {
+                "awayScore": 0,
+                "awayTeamId": 775553040,
+                "homeScore": 0,
+                "homeTeamId": 775553037,
+                "isGameOfTheWeek": false,
+                "scheduleId": 544735518,
+                "seasonIndex": 0,
+                "stageIndex": 1,
+                "status": 1,
+                "weekIndex": 15
+            },
+            "544735519": {
+                "awayScore": 46,
+                "awayTeamId": 775553049,
+                "homeScore": 45,
+                "homeTeamId": 775553025,
+                "isGameOfTheWeek": false,
+                "scheduleId": 544735519,
+                "seasonIndex": 0,
+                "stageIndex": 1,
+                "status": 2,
+                "weekIndex": 15
+            },
+            "544735520": {
+                "awayScore": 2,
+                "awayTeamId": 775553034,
+                "homeScore": 0,
+                "homeTeamId": 775553038,
+                "isGameOfTheWeek": false,
+                "scheduleId": 544735520,
+                "seasonIndex": 0,
+                "stageIndex": 1,
+                "status": 2,
+                "weekIndex": 15
+            },
+            "544735521": {
+                "awayScore": 0,
+                "awayTeamId": 775553060,
+                "homeScore": 0,
+                "homeTeamId": 775553043,
+                "isGameOfTheWeek": false,
+                "scheduleId": 544735521,
+                "seasonIndex": 0,
+                "stageIndex": 1,
+                "status": 1,
+                "weekIndex": 15
+            },
+            "544735522": {
+                "awayScore": 0,
+                "awayTeamId": 775553027,
+                "homeScore": 0,
+                "homeTeamId": 775553029,
+                "isGameOfTheWeek": false,
+                "scheduleId": 544735522,
+                "seasonIndex": 0,
+                "stageIndex": 1,
+                "status": 1,
+                "weekIndex": 15
+            },
+            "544735523": {
+                "awayScore": 0,
+                "awayTeamId": 775553046,
+                "homeScore": 0,
+                "homeTeamId": 775553055,
+                "isGameOfTheWeek": false,
+                "scheduleId": 544735523,
+                "seasonIndex": 0,
+                "stageIndex": 1,
+                "status": 1,
+                "weekIndex": 15
+            },
+            "544735524": {
+                "awayScore": 0,
+                "awayTeamId": 775553051,
+                "homeScore": 0,
+                "homeTeamId": 775553054,
+                "isGameOfTheWeek": false,
+                "scheduleId": 544735524,
+                "seasonIndex": 0,
+                "stageIndex": 1,
+                "status": 1,
+                "weekIndex": 15
+            },
+            "544735525": {
+                "awayScore": 0,
+                "awayTeamId": 775553041,
+                "homeScore": 0,
+                "homeTeamId": 775553031,
+                "isGameOfTheWeek": false,
+                "scheduleId": 544735525,
+                "seasonIndex": 0,
+                "stageIndex": 1,
+                "status": 1,
+                "weekIndex": 15
+            },
+            "544735526": {
+                "awayScore": 94,
+                "awayTeamId": 775553035,
+                "homeScore": 6,
+                "homeTeamId": 775553059,
+                "isGameOfTheWeek": false,
+                "scheduleId": 544735526,
+                "seasonIndex": 0,
+                "stageIndex": 1,
+                "status": 2,
+                "weekIndex": 15
+            },
+            "544735527": {
+                "awayScore": 0,
+                "awayTeamId": 775553030,
+                "homeScore": 0,
+                "homeTeamId": 775553050,
+                "isGameOfTheWeek": false,
+                "scheduleId": 544735527,
+                "seasonIndex": 0,
+                "stageIndex": 1,
+                "status": 1,
+                "weekIndex": 15
+            },
+            "544735528": {
+                "awayScore": 0,
+                "awayTeamId": 775553052,
+                "homeScore": 0,
+                "homeTeamId": 775553058,
+                "isGameOfTheWeek": false,
+                "scheduleId": 544735528,
+                "seasonIndex": 0,
+                "stageIndex": 1,
+                "status": 1,
+                "weekIndex": 15
+            },
+            "544735529": {
+                "awayScore": 0,
+                "awayTeamId": 775553045,
+                "homeScore": 0,
+                "homeTeamId": 775553028,
+                "isGameOfTheWeek": false,
+                "scheduleId": 544735529,
+                "seasonIndex": 0,
+                "stageIndex": 1,
+                "status": 1,
+                "weekIndex": 15
+            },
+            "544735530": {
+                "awayScore": 0,
+                "awayTeamId": 775553057,
+                "homeScore": 0,
+                "homeTeamId": 775553047,
+                "isGameOfTheWeek": false,
+                "scheduleId": 544735530,
+                "seasonIndex": 0,
+                "stageIndex": 1,
+                "status": 1,
+                "weekIndex": 15
+            },
+            "544735531": {
+                "awayScore": 0,
+                "awayTeamId": 775553026,
+                "homeScore": 0,
+                "homeTeamId": 775553039,
+                "isGameOfTheWeek": false,
+                "scheduleId": 544735531,
+                "seasonIndex": 0,
+                "stageIndex": 1,
+                "status": 1,
+                "weekIndex": 15
+            },
+            "544735532": {
+                "awayScore": 0,
+                "awayTeamId": 775553024,
+                "homeScore": 0,
+                "homeTeamId": 775553036,
+                "isGameOfTheWeek": false,
+                "scheduleId": 544735532,
+                "seasonIndex": 0,
+                "stageIndex": 1,
+                "status": 1,
+                "weekIndex": 15
+            }
+        }
+    ]
+}

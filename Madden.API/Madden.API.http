@@ -1,0 +1,6 @@
+@Madden.API_HostAddress = http://localhost:5070
+
+GET {{Madden.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
